@@ -446,7 +446,6 @@ article,
 	background: #fff1f1;
 }
 
-form#account-form {
 form#account-form,
 form#profile-form,
 form#task-form,
@@ -471,6 +470,11 @@ form#schedule-form select {
 	box-sizing: border-box;
 	width: 100%;
 	padding: 0.55rem;
+	border: 1px solid #aebdd0;
+	border-radius: 0.35rem;
+	background: white;
+	color: inherit;
+	font: inherit;
 }
 
 form#account-form button,
@@ -568,6 +572,30 @@ button {
 	font: inherit;
 }
 
+input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]),
+textarea,
+select {
+	box-sizing: border-box;
+	border: 1px solid #aebdd0;
+	border-radius: 0.35rem;
+	background: white;
+	color: #1f2937;
+	font: inherit;
+}
+
+input:not([type="checkbox"]):not([type="radio"]):not([type="button"]):not([type="submit"]),
+textarea {
+	min-height: 2.5rem;
+}
+
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+button:focus-visible {
+	outline: 3px solid #5b9bd5;
+	outline-offset: 2px;
+}
+
 input[type="search"] {
 	width: min(30rem, 100%);
 	padding: 0.5rem;
@@ -599,6 +627,48 @@ dd {
 
 #status[data-kind="error"] {
 	color: #a11b1b;
+}
+
+[hidden] {
+	display: none !important;
+}
+
+#results,
+#task-results,
+.schedule-group-cards {
+	display: grid;
+	gap: 1rem;
+}
+
+#results > article,
+#task-results > article,
+.schedule-detail-card,
+.schedule-summary-card,
+.schedule-group-cards article {
+	box-sizing: border-box;
+	padding: 1.25rem;
+	border: 1px solid #d5deea;
+	border-radius: 0.75rem;
+	background: white;
+	box-shadow: 0 0.25rem 0.75rem rgb(31 41 55 / 6%);
+}
+
+#results > article h2,
+#task-results > article h2,
+.schedule-detail-card h2,
+.schedule-summary-card h3 {
+	margin-top: 0;
+}
+
+#results > article p,
+#task-results > article p {
+	line-height: 1.5;
+}
+
+#results > article a,
+#task-results > article a {
+	display: inline-block;
+	font-weight: 700;
 }
 
 @media (max-width: 520px) {
